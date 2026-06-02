@@ -38,6 +38,7 @@ CORSMiddleware,
 allow_origins=['http://localhost:5173'],
 allow_methods=['*'],
 allow_headers=['*'],
+allow_credentials=True
 )
 
 app.include_router(producto_router, prefix="/api/v1/productos", tags=["producto"])
